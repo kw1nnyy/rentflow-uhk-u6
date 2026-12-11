@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RentFlow – Kompletní BPMN 2.0 &amp; DMN Prototyp správy pronájmů</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col antialiased">
+
+  <!-- 1. HORNÍ LIŠTA S PŘEPÍNAČEM ROLÍ A RESETEM -->
+  <header class="sticky top-0 z-30 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between py-3 gap-3">
+        
+        <!-- Logo & Název -->
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-lg shadow-sm">
+            RF
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-slate-900 tracking-tight text-lg">RentFlow</span>
+              <span class="text-[11px] font-mono font-medium px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 border border-indigo-200">
+                BPMN 2.0 + DMN
+              </span>
+            </div>
+            <p class="text-xs text-slate-500">End-to-end automatizace pronájmu nemovitosti</p>
+          </div>
+        </div>
+
+        <!-- Přepínač rolí + Reset -->
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <nav id="role-switcher" aria-label="Přepínač rolí" class="inline-flex rounded-lg bg-slate-100 p-1 border border-slate-200">
+            <!-- Vykresluje app.js -->
+          </nav>
+
+          <button
+            id="btn-reset-demo"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-rose-700 bg-rose-50 hover:bg-rose-100 border border-rose-200 rounded-lg transition cursor-pointer"
+            title="Smaže uložený stav v localStorage a obnoví výchozí stav"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            Resetovat demo
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. VIZUÁLNÍ LIŠTA PRŮBĚHU PROCESU (BPMN STEPPER) -->
+  <section class="bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+        <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">
+          Průběh procesu (BPMN Workflow)
+        </span>
+        <div class="flex items-center gap-2">
+          <span id="apartment-status-badge" class="text-xs font-mono font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">
+            Stav bytu: Volný
+          </span>
+          <span id="process-status-badge" class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700">
+            Čeká na import poptávky
+          </span>
+        </div>
+      </div>
+      <div id="bpmn-stepper" class="overflow-x-auto pb-1">
+        <!-- Vykresluje app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. HLAVNÍ PRACOVNÍ PLOCHA PODLE AKTIVNÍ ROLE -->
+  <main id="app-content" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <!-- Vykresluje app.js -->
+  </main>
+
+  <!-- 4. AUDITNÍ LOG PROCESU (BPMN EVENT TRACE) -->
+  <footer class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+    <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+      <div class="px-4 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-600">
+            Auditní záznam procesu &amp; stav v localStorage
+          </h2>
+        </div>
+        <span id="case-id-label" class="text-xs font-mono text-slate-500">Žádný aktivní případ</span>
+      </div>
+      <div id="audit-log" class="divide-y divide-slate-100 max-h-60 overflow-y-auto text-xs">
+        <!-- Vykresluje app.js -->
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
