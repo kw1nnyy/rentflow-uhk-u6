@@ -15,7 +15,3 @@ Interaktivní webový prototyp informačního systému **RentFlow**, vytvořený
 6. **Paralelní běh (`Gateway_ParallelSplit`):** Generování e-smlouvy s QR platbou + PSD2 párování (vč. simulace `BoundaryEvent_Timer48h`) souběžně s přípravou předání makléřem.
 7. **Předání bytu (`Task_PredatByt`):** Tabletový předávací e-protokol se zápisem měřidel a dotykovým podpisem na `<canvas>`.
 
-## Spuštění aplikace
-Aplikace nevyžaduje instalaci ani backend – běží přímo v prohlížeči (stav se ukládá do `localStorage`):
-- Otevřete odkaz na **GitHub Pages** výše, nebo
-- Stáhněte repozitář a otevřete soubor `index.html` v libovolném moderním prohlížeči.
