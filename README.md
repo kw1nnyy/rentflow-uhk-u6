@@ -2,7 +2,7 @@
 
 Interaktivní webový prototyp informačního systému **RentFlow**, vytvořený podle analytického zadání z **Ú5** a cílového procesního modelu **TO-BE (`Process_RK_TOBE`)** včetně rozhodovací tabulky **DMN (`Decision_TriazBonity`)**.
 
-- **Řešitelský tým:** Ivan Drach, *[Jméno a příjmení druhého člena týmu]*
+- **Řešitelský tým:** Ivan Drach,
 - **Předmět / Skupina:** Modelování podnikových procesů (FIM UHK) – Úterý 14:55
 - **Živá aplikace (GitHub Pages):** `https://<vas-login>.github.io/rentflow-uhk-u6/`
 
