@@ -4,7 +4,7 @@ Interaktivní webový prototyp informačního systému **RentFlow**, vytvořený
 
 - **Řešitel:** Ivan Drach
 - **Skupina:** Úterý 14:55
-- **Živá aplikace:** `https://<vas-login>.github.io/rentflow-uhk-u6/`
+- **Živá aplikace:** `kw1nnyy.github.io/rentflow-uhk-u6/`
 
 ## Pokryté kroky TO-BE procesu
 1. **Příjem poptávky (`Task_ImportCRM`):** Automatické založení karty klienta a případu v CRM.
